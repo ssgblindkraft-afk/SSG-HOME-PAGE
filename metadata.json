@@ -1,0 +1,6 @@
+{
+  "name": "SSG BlindKraft",
+  "description": "Custom window blinds crafted for modern Indian homes and commercial spaces. Explore Roller, Zebra, Wooden Venetian, Roman, Honeycomb, Shangri-La & Motorized blinds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
