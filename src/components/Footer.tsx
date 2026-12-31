@@ -1,5 +1,6 @@
 import { MapPin, Phone, Mail } from 'lucide-react';
 import { ALL_COLLECTIONS, BRAND, BlindCollection } from '../data/catalog';
+import { BrandLogo } from './BrandLogo';
 
 interface FooterProps {
   onSelectProduct: (product: BlindCollection) => void;
@@ -24,27 +25,19 @@ export function Footer({ onSelectProduct }: FooterProps) {
   };
 
   return (
-    <footer className="bg-white border-t border-[#E5E4E0] text-[#1F2124]">
+    <footer className="bg-[#1E2430] text-slate-200">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-8 pt-16 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14">
           <div className="lg:col-span-4 space-y-5">
-            <a href="#top" className="inline-flex items-center gap-3">
-              <img
-                src="/assets/ssg-logo-transparent.png"
-                alt="SSG logo"
-                referrerPolicy="no-referrer"
-                className="h-10 w-auto object-contain"
-              />
-              <span className="font-display text-2xl font-bold text-[#1F2124]">
-                {BRAND.name}
-              </span>
+            <a href="#top" aria-label={`${BRAND.name} home`} className="inline-flex items-center">
+              <BrandLogo showWordmark variant="dark" />
             </a>
 
-            <p className="font-display text-[17px] leading-[1.6] text-[#55575A] max-w-xs">
+            <p className="text-[15px] leading-[1.68] text-slate-300 max-w-xs">
               {BRAND.tagline}
             </p>
 
-            <div className="flex items-center gap-2.5 pt-1">
+            <div className="flex items-center gap-3 pt-1">
               {[
                 {
                   label: 'in',
@@ -73,7 +66,7 @@ export function Footer({ onSelectProduct }: FooterProps) {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.aria}
-                  className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#1F2124] text-white text-[11px] font-bold hover:bg-[#EF7B1B] hover:-translate-y-0.5 transition-all duration-200"
+                  className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#273041] text-white text-xs font-bold border border-white/15 hover:bg-[#EF7B1B] hover:border-[#EF7B1B] hover:-translate-y-0.5 transition-all duration-200"
                 >
                   {social.label}
                 </a>
@@ -82,15 +75,15 @@ export function Footer({ onSelectProduct }: FooterProps) {
           </div>
 
           <div className="lg:col-span-2 space-y-4">
-            <h3 className="font-display text-lg font-bold text-[#1F2124]">Quick Links</h3>
-            <ul className="space-y-2.5 text-sm text-[#55575A]">
+            <h3 className="font-display text-lg font-bold text-white">Quick Links</h3>
+            <ul className="space-y-3 text-[15px] text-slate-300">
               <li>
                 <a href="#top" className="hover:text-[#EF7B1B] transition-colors">
                   Home
                 </a>
               </li>
               <li>
-                <a href="#news" className="text-[#EF7B1B] font-medium hover:text-[#D9680E] transition-colors">
+                <a href="#news" className="hover:text-[#EF7B1B] transition-colors">
                   News
                 </a>
               </li>
@@ -113,8 +106,8 @@ export function Footer({ onSelectProduct }: FooterProps) {
           </div>
 
           <div className="lg:col-span-3 space-y-4">
-            <h3 className="font-display text-lg font-bold text-[#1F2124]">Products</h3>
-            <ul className="space-y-2.5 text-sm text-[#55575A]">
+            <h3 className="font-display text-lg font-bold text-white">Products</h3>
+            <ul className="space-y-3 text-[15px] text-slate-300">
               {FOOTER_PRODUCT_LINKS.map((item) => (
                 <li key={item.label}>
                   <button
@@ -130,13 +123,13 @@ export function Footer({ onSelectProduct }: FooterProps) {
           </div>
 
           <div className="lg:col-span-3 space-y-4">
-            <h3 className="font-display text-lg font-bold text-[#1F2124]">Contact Detail</h3>
-            <div className="space-y-3 text-sm text-[#55575A]">
+            <h3 className="font-display text-lg font-bold text-white">Contact Detail</h3>
+            <div className="space-y-4 text-[15px] text-slate-300">
               <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#EF7B1B] shrink-0 mt-1" strokeWidth={1.75} />
-                <div className="leading-snug space-y-1">
+                <MapPin className="w-5 h-5 text-[#EF7B1B] shrink-0 mt-1" strokeWidth={1.75} />
+                <div className="leading-relaxed space-y-1.5">
                   <p>
-                    <strong className="text-[#1F2124]">Gujarat Office:</strong>{' '}
+                    <strong className="text-white">Gujarat Office:</strong>{' '}
                     <a
                       href={BRAND.mapsUrl}
                       target="_blank"
@@ -150,7 +143,7 @@ export function Footer({ onSelectProduct }: FooterProps) {
                     href={BRAND.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block text-xs font-semibold text-[#EF7B1B] hover:text-[#D9680E] underline underline-offset-4 transition-colors"
+                    className="inline-block text-sm font-semibold text-[#EF7B1B] hover:text-white underline underline-offset-4 transition-colors"
                   >
                     Open in Google Maps
                   </a>
@@ -158,20 +151,20 @@ export function Footer({ onSelectProduct }: FooterProps) {
               </div>
 
               <div className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#1F2124] shrink-0 mt-0.5" strokeWidth={1.75} />
+                <Phone className="w-5 h-5 text-[#EF7B1B] shrink-0 mt-0.5" strokeWidth={1.75} />
                 <p>
-                  Mobile / WhatsApp:{' '}
                   <a
                     href={BRAND.phoneHref}
-                    className="text-[#1F2124] font-medium hover:text-[#EF7B1B] tabular-nums"
+                    className="text-white font-semibold hover:text-[#EF7B1B] tabular-nums"
                   >
                     {BRAND.phoneDisplay}
-                  </a>
+                  </a>{' '}
+                  <span className="text-slate-400 text-sm">(Call / WhatsApp)</span>
                 </p>
               </div>
 
               <div className="flex items-start gap-2.5">
-                <Mail className="w-4 h-4 text-[#1F2124] shrink-0 mt-0.5" strokeWidth={1.75} />
+                <Mail className="w-5 h-5 text-[#EF7B1B] shrink-0 mt-0.5" strokeWidth={1.75} />
                 <a href={BRAND.emailHref} className="hover:text-[#EF7B1B] break-all">
                   {BRAND.email}
                 </a>
@@ -180,7 +173,7 @@ export function Footer({ onSelectProduct }: FooterProps) {
           </div>
         </div>
 
-        <div className="pt-6 border-t border-[#E5E4E0] text-center text-xs text-[#55575A]">
+        <div className="pt-6 border-t border-white/15 text-center text-sm text-slate-400">
           <p>
             © {year} {BRAND.legalName} · Part of SSG Furnishing Solutions Ltd. All rights
             reserved.

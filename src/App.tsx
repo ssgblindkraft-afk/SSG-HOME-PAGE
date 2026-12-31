@@ -14,7 +14,7 @@ export default function App() {
   const [selectedProduct, setSelectedProduct] = useState<BlindCollection | null>(null);
 
   return (
-    <div className="min-h-screen bg-white text-[#1F2124] flex flex-col">
+    <div className="min-h-screen bg-[#F7F8FA] text-[#1E2430] flex flex-col">
       <Navbar />
       <main className="flex-1">
         <HeroSection />

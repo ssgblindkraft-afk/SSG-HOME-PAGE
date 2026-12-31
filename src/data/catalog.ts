@@ -1,5 +1,5 @@
 export const BRAND = {
-  name: 'SSG BlindKraft',
+  name: 'SSG Blind Kraft',
   legalName: 'SSG Blind Kraft Private Limited',
   parentGroup: 'SSG Furnishings Group',
   parentUrl: 'https://ssgfurnishings.com/',
@@ -8,7 +8,7 @@ export const BRAND = {
   phoneHref: 'tel:+919724040908',
   whatsappNumber: '919724040908',
   whatsappUrl:
-    'https://wa.me/919724040908?text=Hello%20SSG%20BlindKraft%2C%20I%20would%20like%20to%20enquire%20about%20custom%20window%20blinds.',
+    'https://wa.me/919724040908?text=Hello%20SSG%20Blind%20Kraft%2C%20I%20would%20like%20to%20enquire%20about%20custom%20window%20blinds.',
   email: 'ssgblindkraft@gmail.com',
   emailHref: 'mailto:ssgblindkraft@gmail.com',
   foundedYear: '2015',
@@ -440,7 +440,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     date: 'September 2026',
     quote:
-      'For residential projects, consistent fabric alignment and clean pelmet detailing matter most. SSG BlindKraft delivered our custom walnut slats and sheer horizon blinds right on schedule with dependable warranty and after-sales support.',
+      'For residential projects, consistent fabric alignment and clean pelmet detailing matter most. SSG Blind Kraft delivered our custom walnut slats and sheer horizon blinds right on schedule with dependable warranty and after-sales support.',
   },
   {
     id: 'r3',
@@ -475,7 +475,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Are you a manufacturer or a reseller?',
     answer:
-      'SSG BlindKraft operates as part of the SSG Furnishings Group, which manufactures custom window blinds in-house since 2015. Direct manufacturing ensures consistent hardware quality, fabric authenticity, and dedicated after-sales service.',
+      'SSG Blind Kraft operates as part of the SSG Furnishings Group, which manufactures custom window blinds in-house since 2015. Direct manufacturing ensures consistent hardware quality, fabric authenticity, and dedicated after-sales service.',
   },
   {
     question: 'What types of window blinds do you manufacture?',

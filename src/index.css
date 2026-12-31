@@ -1,25 +1,34 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-display: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
+  /* 60% Dominant Neutral Canvas */
+  --color-canvas: #F7F8FA;
+  --color-canvas-pure: #FFFFFF;
+
+  /* 30% Structural Surfaces & Ink */
+  --color-slate-deep: #1E2430;
+  --color-slate-panel: #273041;
+  --color-surface-soft: #ECEFF4;
+  --color-border-soft: #DCE0E7;
+  --color-ink-body: #424B5C;
+
+  /* 10% Brand Orange Accent */
   --color-ssg-orange: #EF7B1B;
-  --color-ssg-orange-dark: #D9680E;
-  --color-ssg-grey: #55575A;
-  --color-ssg-ink: #1F2124;
-  --color-ssg-surface: #F6F6F4;
-  --color-ssg-border: #E5E4E0;
+  --color-ssg-orange-dark: #D4660C;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #ffffff;
-    color: var(--color-ssg-ink);
+    font-size: 16px;
+    background-color: var(--color-canvas);
+    color: var(--color-slate-deep);
   }
 
-  .font-display {
+  h1, h2, h3, .font-display {
     font-family: var(--font-display);
   }
 }

@@ -5,70 +5,75 @@ import { Reveal } from './Reveal';
 
 export function HeroSection() {
   return (
-    <section id="top" className="bg-white border-b border-[#E5E4E0]">
-      <div className="relative min-h-[470px] sm:min-h-[550px] lg:min-h-[600px] flex items-center justify-center overflow-hidden bg-[#1F2124]">
+    <section id="top" className="bg-white border-b border-[#DCE0E7]">
+      <div className="relative min-h-[500px] sm:min-h-[580px] lg:min-h-[620px] flex items-center justify-center overflow-hidden bg-[#1E2430]">
         <SafeImage
           src={HERO_IMAGE}
-          alt="Custom window blinds by SSG BlindKraft inside a sunlit modern interior"
+          alt="Custom window blinds by SSG Blind Kraft inside a sunlit modern interior"
           loading="eager"
-          fallbackTitle="SSG BlindKraft Window Blinds"
+          fallbackTitle="SSG Blind Kraft Window Blinds"
           className="absolute inset-0 w-full h-full object-cover object-center hero-slow-zoom will-change-transform"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/48 to-black/72"
+          className="absolute inset-0 bg-gradient-to-b from-[#1E2430]/75 via-[#1E2430]/58 to-[#1E2430]/82"
         />
 
         <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 py-20 text-center text-white space-y-6">
-          <p className="text-xs sm:text-sm font-medium tracking-[0.06em] text-white/90">
-            {BRAND.parentGroup} · Ahmedabad &amp; Pan-India · Since {BRAND.foundedYear}
+          <p className="text-sm sm:text-[15px] font-medium tracking-[0.04em] text-slate-200">
+            {BRAND.parentGroup} · Gujarat &amp; Pan-India · Since {BRAND.foundedYear}
           </p>
 
-          <h1 className="font-display font-semibold text-white leading-[1.06] tracking-[-0.01em] text-balance text-[clamp(2.6rem,5.2vw,4.6rem)]">
-            SSG BlindKraft
+          <h1 className="font-display font-bold text-white leading-[1.06] tracking-[-0.02em] text-balance text-[clamp(2.85rem,5.5vw,4.75rem)]">
+            SSG Blind Kraft
           </h1>
 
-          <p className="mx-auto max-w-2xl text-base sm:text-lg leading-[1.65] text-white/90">
-            {BRAND.tagline}. Custom-engineered Roller, Zebra, Wooden Venetian, Roman, Honeycomb,
-            and Shangri-La blinds for modern homes and workspaces.
+          <p className="mx-auto max-w-2xl text-base sm:text-[19px] leading-[1.65] text-slate-100 font-normal">
+            {BRAND.tagline}. Custom Roller, Zebra, Wooden Venetian, Roman, Honeycomb, and
+            Shangri-La blinds built for modern homes and offices.
           </p>
 
-          <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
+          <div className="pt-3 flex flex-wrap items-center justify-center gap-4">
             <a
               href={BRAND.orderUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold bg-[#EF7B1B] text-white hover:bg-[#D9680E] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 rounded-[4px] whitespace-nowrap shrink-0 shadow-md hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[15px] font-semibold bg-[#EF7B1B] text-white hover:bg-[#D4660C] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 rounded-md whitespace-nowrap shrink-0 shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <span>Order Online</span>
-              <ArrowUpRight className="w-4 h-4" strokeWidth={2} />
+              <ArrowUpRight className="w-5 h-5" strokeWidth={2.25} />
             </a>
 
             <a
               href="#collections"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white border border-white/80 hover:bg-white hover:text-[#1F2124] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 rounded-[4px] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[15px] font-semibold text-white bg-white/10 backdrop-blur-xs border border-white/60 hover:bg-white hover:text-[#1E2430] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 rounded-md whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <span>Explore Collections</span>
-              <ArrowDown className="w-4 h-4" strokeWidth={2} />
+              <ArrowDown className="w-4 h-4" strokeWidth={2.25} />
             </a>
           </div>
         </div>
       </div>
 
-      <Reveal className="max-w-[1280px] mx-auto px-5 sm:px-8 py-10 grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8">
-        {PROOF_METRICS.map((metric) => (
-          <div
-            key={metric.label}
-            className="text-center sm:text-left space-y-1 transition-transform duration-200 hover:-translate-y-1"
-          >
-            <p className="font-display text-3xl sm:text-[36px] font-semibold text-[#EF7B1B] leading-none tabular-nums">
-              {metric.value}
-            </p>
-            <p className="text-sm font-semibold text-[#1F2124] pt-1">{metric.label}</p>
-            <p className="text-xs text-[#55575A]">{metric.detail}</p>
-          </div>
-        ))}
-      </Reveal>
+      {/* 30% Structural Deep Slate Proof Band anchoring the Hero */}
+      <div className="bg-[#1E2430] text-white">
+        <Reveal className="max-w-[1280px] mx-auto px-5 sm:px-8 py-10 grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8">
+          {PROOF_METRICS.map((metric) => (
+            <div
+              key={metric.label}
+              className="text-center sm:text-left space-y-1.5 transition-transform duration-200 hover:-translate-y-1"
+            >
+              <p className="font-display text-3xl sm:text-[40px] font-bold text-[#EF7B1B] leading-none tabular-nums">
+                {metric.value}
+              </p>
+              <p className="text-[15px] sm:text-base font-semibold text-white pt-1">
+                {metric.label}
+              </p>
+              <p className="text-sm text-slate-300">{metric.detail}</p>
+            </div>
+          ))}
+        </Reveal>
+      </div>
     </section>
   );
 }

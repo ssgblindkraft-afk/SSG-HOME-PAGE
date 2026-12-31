@@ -26,7 +26,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
   if (!product) return null;
 
   const whatsappText = encodeURIComponent(
-    `Hello SSG BlindKraft, I would like specifications and fabric catalog details for ${product.name}.`
+    `Hello SSG Blind Kraft, I would like specifications and fabric catalog details for ${product.name}.`
   );
 
   return (
@@ -34,20 +34,20 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-product-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#1F2124]/65 backdrop-blur-[2px]"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#1E2430]/75 backdrop-blur-xs"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-white border border-[#E5E4E0] rounded-sm shadow-xl"
+        className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-white border border-[#DCE0E7] rounded-lg shadow-2xl"
         onClick={(event) => event.stopPropagation()}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-white border-b border-[#E5E4E0]">
-          <span className="text-xs font-medium text-[#55575A]">{product.categoryLabel}</span>
+        <div className="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-white border-b border-[#DCE0E7]">
+          <span className="text-sm font-semibold text-[#D4660C]">{product.categoryLabel}</span>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close specifications"
-            className="inline-flex items-center justify-center w-9 h-9 text-[#1F2124] hover:bg-[#F6F6F4] rounded-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7B1B]"
+            className="inline-flex items-center justify-center w-10 h-10 text-[#1E2430] hover:bg-[#ECEFF4] rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7B1B]"
           >
             <X className="w-5 h-5" />
           </button>
@@ -56,7 +56,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
         <div className="p-6 sm:p-8 space-y-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
             {product.image && (
-              <div className="md:col-span-5 aspect-[4/3] overflow-hidden bg-[#F0F0EC] rounded-sm">
+              <div className="md:col-span-5 aspect-[4/3] overflow-hidden bg-[#ECEFF4] rounded-md">
                 <SafeImage
                   src={product.image}
                   alt={product.imageAlt}
@@ -68,34 +68,34 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
             <div className={product.image ? 'md:col-span-7 space-y-3' : 'md:col-span-12 space-y-3'}>
               <h2
                 id="modal-product-title"
-                className="font-display text-3xl sm:text-4xl font-semibold text-[#1F2124] leading-tight"
+                className="font-display text-3xl sm:text-4xl font-bold text-[#1E2430] leading-tight"
               >
                 {product.name}
               </h2>
-              <p className="text-sm sm:text-[15px] leading-relaxed text-[#55575A]">
+              <p className="text-[15px] sm:text-base leading-relaxed text-[#424B5C]">
                 {product.fullDescription}
               </p>
-              <p className="text-xs text-[#D9680E] pt-1">
+              <p className="text-sm font-semibold text-[#1E2430] pt-1">
                 Series: {product.catalogSeries.join(' · ')}
               </p>
             </div>
           </div>
 
-          <div className="border-t border-[#E5E4E0] pt-6">
-            <h3 className="font-display text-2xl font-semibold text-[#1F2124] mb-4">
+          <div className="border-t border-[#ECEFF4] pt-6">
+            <h3 className="font-display text-2xl font-bold text-[#1E2430] mb-4">
               Available Series &amp; Finishes
             </h3>
-            <div className="divide-y divide-[#E5E4E0] border-t border-b border-[#E5E4E0]">
+            <div className="divide-y divide-[#ECEFF4] border-t border-b border-[#ECEFF4]">
               {product.variants.map((variant) => (
                 <div
                   key={variant.name}
-                  className="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+                  className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
                 >
                   <div>
-                    <p className="text-sm font-semibold text-[#1F2124]">{variant.name}</p>
-                    <p className="text-xs text-[#55575A]">{variant.finish}</p>
+                    <p className="text-[15px] font-bold text-[#1E2430]">{variant.name}</p>
+                    <p className="text-sm text-[#424B5C]">{variant.finish}</p>
                   </div>
-                  <p className="text-xs font-medium text-[#D9680E] shrink-0">
+                  <p className="text-sm font-semibold text-[#D4660C] shrink-0">
                     {variant.bestFor}
                   </p>
                 </div>
@@ -103,52 +103,52 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-[15px]">
             <div>
-              <h4 className="font-semibold text-[#1F2124] mb-3">Technical Highlights</h4>
-              <ul className="space-y-2 text-[#55575A]">
+              <h4 className="font-bold text-[#1E2430] mb-3">Technical Highlights</h4>
+              <ul className="space-y-2.5 text-[#424B5C]">
                 {product.highlights.map((item) => (
                   <li key={item} className="flex items-start gap-2.5">
-                    <Check className="w-4 h-4 text-[#EF7B1B] shrink-0 mt-0.5" strokeWidth={2} />
+                    <Check className="w-4 h-4 text-[#EF7B1B] shrink-0 mt-1" strokeWidth={2.5} />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="space-y-3 text-[#55575A]">
+            <div className="space-y-3 text-[#424B5C]">
               <div>
-                <p className="text-xs font-semibold text-[#1F2124]">Light Control</p>
+                <p className="text-sm font-bold text-[#1E2430]">Light Control</p>
                 <p>{product.lightControl}</p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#1F2124]">Operation &amp; Mounting</p>
+                <p className="text-sm font-bold text-[#1E2430]">Operation &amp; Mounting</p>
                 <p>
                   {product.controlOptions} · {product.mountingOptions}
                 </p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#1F2124]">Sizing &amp; Span</p>
+                <p className="text-sm font-bold text-[#1E2430]">Sizing &amp; Span</p>
                 <p>{product.maxWidthNote}</p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#1F2124]">Warranty Coverage</p>
+                <p className="text-sm font-bold text-[#1E2430]">Warranty Coverage</p>
                 <p>{product.warranty}</p>
               </div>
             </div>
           </div>
 
-          <div className="pt-4 border-t border-[#E5E4E0] flex flex-wrap items-center justify-between gap-4">
+          <div className="pt-4 border-t border-[#ECEFF4] flex flex-wrap items-center justify-between gap-4">
             <a
               href={`https://wa.me/${BRAND.whatsappNumber}?text=${whatsappText}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold bg-[#EF7B1B] text-white hover:bg-[#D9680E] rounded-sm transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[15px] font-semibold bg-[#EF7B1B] text-white hover:bg-[#D4660C] rounded-md transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap"
             >
-              <MessageCircle className="w-4 h-4" />
+              <MessageCircle className="w-5 h-5" />
               <span>Request Catalog on WhatsApp</span>
             </a>
-            <p className="text-xs text-[#55575A]">
-              Ideal for: <span className="text-[#1F2124] font-medium">{product.idealFor}</span>
+            <p className="text-sm text-[#424B5C]">
+              Ideal for: <span className="text-[#1E2430] font-semibold">{product.idealFor}</span>
             </p>
           </div>
         </div>
